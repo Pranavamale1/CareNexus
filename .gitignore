@@ -1,0 +1,18 @@
+# Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Firebase / Secrets
+*.json
+firebase-adminsdk-*.json
+
+# IDE
+.idea/
+.vscode/
+*.iml
